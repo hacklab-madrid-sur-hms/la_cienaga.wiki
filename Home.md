@@ -2,6 +2,6 @@
 ## ¿Qué es el proyecto La Ciénaga?
 ## Estructura del proyecto
 ## Plugins integrados
-* Contratos Públicos
+* [Contratos Públicos](https://github.com/hacklab-madrid-sur-hms/la_cienaga/wiki/Plugin:-Contratos-P%C3%BAblicos)
 * Subvenciones
 * Listas electorales
