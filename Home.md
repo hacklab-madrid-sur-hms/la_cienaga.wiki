@@ -3,5 +3,5 @@
 ## Estructura del proyecto
 ## Plugins integrados
 * [Contratos Públicos](https://github.com/hacklab-madrid-sur-hms/la_cienaga/wiki/Plugin:-Contratos-P%C3%BAblicos)
-* Subvenciones
-* Listas electorales
+* [Subvenciones](https://github.com/hacklab-madrid-sur-hms/la_cienaga/wiki/Plugin:-Subvenciones)
+* [Listas Electorales](https://github.com/hacklab-madrid-sur-hms/la_cienaga/wiki/Plugin:-Listas-Electorales)
