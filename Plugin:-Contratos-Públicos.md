@@ -38,3 +38,4 @@ El enfoque utilizado para obtener los datos de contratación de la Comunidad Aut
 ## Referencias
 * [Open Contracting Partnership](https://www.open-contracting.org/es)
 * [Open Contracting Data Standard (OCDS)](https://standard.open-contracting.org/latest/es)
+* [Red Flags](https://tenders.guru/blog/red-flags-what-they-are-and-how-to-use-them)
