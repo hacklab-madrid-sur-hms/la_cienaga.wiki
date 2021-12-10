@@ -1,5 +1,6 @@
 # Plugin: Contratos Públicos
 ## Objetivo
+La contratación pública es uno de los procedimientos que más abiertos y susceptibles de control por parte de la sociedad civil debería ser y, por el contrario, es uno de los procedimientos más cerrados y oscuros a pesar de ser el centro de las principales tramas de corrupción y fraude. Este *plugin* está pensado como un plugin de largo recorrido con el objetivo de desarrollar un sistema de extracción y análisis de toda la contratación pública del Estado (tanto a nivel estatal como autonómico como local).
 ## Flujo de datos
 ### Obtención de los datos
 #### Contratación del Estado
