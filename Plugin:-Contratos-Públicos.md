@@ -6,7 +6,6 @@
 #### Contratación autonómica
 ##### C.A. de Andalucía
 ##### C.A. de Aragón
-##### C.A. de Madrid
 ##### C.A. del Principado de Asturias
 ##### C.A. de les Illes Balears
 ##### C.A. de Canarias
