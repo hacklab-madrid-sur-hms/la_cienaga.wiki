@@ -48,3 +48,4 @@ Sería interesante:
 * [Open Contracting Partnership](https://www.open-contracting.org/es)
 * [Open Contracting Data Standard (OCDS)](https://standard.open-contracting.org/latest/es)
 * [Red Flags](https://tenders.guru/blog/red-flags-what-they-are-and-how-to-use-them)
+* [EU: Red Flags Project](https://ec.europa.eu/antifraud-knowledge-centre/library-good-practices-and-case-studies/good-practices/early-warning-red-flags_es)
