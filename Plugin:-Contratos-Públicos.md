@@ -38,6 +38,8 @@ El enfoque utilizado para obtener los datos de contratación de la Comunidad Aut
 [![¿Qué son las banderas rojas?](https://img.youtube.com/vi/-GXQVDfQL0E/0.jpg)](https://www.youtube.com/watch?v=-GXQVDfQL0E)
 ### Enfoque 2: Detección de tramas
 ## Visualización
+Sería interesante:
+- Listado de licitadores y cuántas veces han ganado (¿quizás, también, agregado por Órgano?)
 ## Referencias
 * [Open Contracting Partnership](https://www.open-contracting.org/es)
 * [Open Contracting Data Standard (OCDS)](https://standard.open-contracting.org/latest/es)
