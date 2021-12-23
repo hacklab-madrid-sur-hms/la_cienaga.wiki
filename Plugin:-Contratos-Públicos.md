@@ -43,16 +43,14 @@ Las banderas rojas, o señales de alerta, son señales de que algo es extrañame
 
 Banderas rojas pueden haber cualitativas o cuantitativas. Evidentemente, nosotros estaremos interesados en las cuantitativas ya que, son a partir de éstas a partir de las cuales se podrán extraer indicadores de riesgo en los contratos públicos.
 #### Banderas rojas cualitativas
-
-#### Banderas rojas cuantitativas
-
 ##### Modificación del contrato no justificada tras adjudicación
 
 Los llamados "sobrecostes"
 
 ##### Falta de independencia de los organismos de control "independientes". 
-
 Aquí me gustaría hacer una pequeña aclaración. La LCSP contempla la constitución del [Organismo Independiente de Regulación y Supervisión de la Contratación](https://www.hacienda.gob.es/es-ES/Oirescon/Paginas/HomeOirescon.aspx) (OIRESCON), algo que ya existe en diversos países vecinos y que sería un avance más que significativo respecto a la regulación anterior. No obstante, dicho órgano es un avance a medias ya que su "independencia" deja mucho que desear. OIRESCON depende orgánicamente del Ministerio de Hacienda y sus miembros son nombrados por el Consejo de Ministros por lo que se dice independiente no es. Sólo hace falta echar un ojo de dónde vienen los [técnicos](https://www.eldiario.es/economia/tecnicos-dirigiran-fiscalizara-contratos-publicos_1_1780267.html) de dicho órgano y su [presidenta](https://civio.es/el-boe-nuestro-de-cada-dia/2020/11/07/el-gobierno-nombra-presidenta-del-organismo-de-control-de-la-contratacion-a-una-exconsejera-del-ejecutivo-socialista-de-castilla-la-mancha/). Sí, es una independencia muy a la española.
+
+#### Banderas rojas cuantitativas
 
 ### Enfoque 2: Detección de tramas
 ##### Prácticas colusorias
