@@ -41,6 +41,10 @@ El enfoque utilizado para obtener los datos de contratación de la Comunidad Aut
 Sería interesante:
 - Listado de licitadores y cuántas veces han ganado (¿quizás, también, agregado por Órgano?)
 ## Referencias
+* [Gallir, A.F. "Mapping High-Level Corruption Risks in Spanish Public Procurement"](http://primo-europe.eu/wp-content/uploads/2015/04/Gamir_Corruption-in-Spanish-PP_v2_2015Feb.pdf)
+* [Ferwerda J., Deleanu I., Unger B. "Corruption in public procurement: finding the right indicators"](https://link.springer.com/content/pdf/10.1007/s10610-016-9312-3.pdf)
+* [Fazekas M., Kocsis G. "Uncovering high-level corruption: Cross-national objective corruption risk indicators using public procurement data"](https://www.cambridge.org/core/journals/british-journal-of-political-science/article/abs/uncovering-highlevel-corruption-crossnational-objective-corruption-risk-indicators-using-public-procurement-data/8A1742693965AA92BE4D2BA53EADFDF0)
+* [Fazekas M., Tóth I, King P. "An Objective Corruption Risk Index Using Public Procurement Data"](https://link.springer.com/article/10.1007/s10610-016-9308-z)
 * [Open Contracting Partnership](https://www.open-contracting.org/es)
 * [Open Contracting Data Standard (OCDS)](https://standard.open-contracting.org/latest/es)
 * [Red Flags](https://tenders.guru/blog/red-flags-what-they-are-and-how-to-use-them)
