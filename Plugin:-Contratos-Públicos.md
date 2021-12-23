@@ -52,9 +52,17 @@ Aquí me gustaría hacer una pequeña aclaración. La LCSP contempla la constitu
 
 #### Banderas rojas cuantitativas
 
-### Enfoque 2: Detección de tramas
 ##### Prácticas colusorias
 ##### Falta de transparencia sobre competencia
+##### Troceo de contratos
+##### Tipo de procedimientos utilizados
+Los procedimientos de urgencia, negociados sin publicidad y la aplicación de excepciones para evitar la publicación de las licitaciones en concurso público deberían ser la excepción y estar muy justificados por lo que su uso debería de ser una bandera roja.
+##### Duración del periodo para la presentación de ofertas
+El periodo para la presentación de ofertas no debería ser muy distinto, en circunstancias normales, de un procedimiento a otro. Una duración anómala a la baja, por ejemplo, dos desviaciones típicas por debajo de la media, debería hacer saltar una bandera roja. ¿Qué interés puede existir para que la duración del periodo de presentación de ofertas sea tan corto respecto a la media?
+##### Duración del periodo de decisión
+El periodo de decisión no debería ser muy distinto, en circunstancias normales, de un procedimiento a otro. Una duración anómala a la baja, por ejemplo, dos desviaciones típicas por debajo de la media, debería hacer saltar una bandera roja. ¿Qué interés puede existir para que la duración del periodo de decisión sea tan corto respecto a la media?
+
+### Enfoque 2: Detección de tramas
 
 ## Visualización
 Sería interesante:
