@@ -42,6 +42,9 @@ Las banderas rojas, o señales de alerta, son señales de que algo es extrañame
 [![¿Qué son las banderas rojas?](https://img.youtube.com/vi/-GXQVDfQL0E/0.jpg)](https://www.youtube.com/watch?v=-GXQVDfQL0E)
 
 Banderas rojas pueden haber cualitativas o cuantitativas. Evidentemente, nosotros estaremos interesados en las cuantitativas ya que, son a partir de éstas a partir de las cuales se podrán extraer indicadores de riesgo en los contratos públicos.
+#### Banderas rojas cualitativas
+
+#### Banderas rojas cuantitativas
 
 ### Enfoque 2: Detección de tramas
 
