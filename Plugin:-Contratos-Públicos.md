@@ -33,7 +33,7 @@ El enfoque utilizado para obtener los datos de contratación de la Comunidad Aut
 ### Persistencia de los datos
 ## Análisis
 ### Enfoque 1: Banderas rojas en la contratación
-[![¿Qué son las banderas rojas?](https://img.youtube.com/vi/GXQVDfQL0E/0.jpg)](https://www.youtube.com/watch?v=GXQVDfQL0E)
+[![¿Qué son las banderas rojas?](https://img.youtube.com/vi/-GXQVDfQL0E/0.jpg)](https://www.youtube.com/watch?v=-GXQVDfQL0E)
 ### Enfoque 2: Detección de tramas
 ## Visualización
 ## Referencias
