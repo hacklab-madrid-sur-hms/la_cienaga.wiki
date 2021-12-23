@@ -35,8 +35,15 @@ El enfoque utilizado para obtener los datos de contratación de la Comunidad Aut
 ### Persistencia de los datos
 ## Análisis
 ### Enfoque 1: Banderas rojas en la contratación
+Las banderas rojas, o señales de alerta, son señales de que algo es extrañamente inusual (o, igual, no tan inusual) y probablemente constitutivo de fraude en la contratación pública. Como señales de alarma que son, que un contrato público tenga una bandera roja no necesariamente significa que esté cometiendo algún tipo de fraude pero, lo que sí que es cierto es que existe algo inusual que hay que revisar. Lo que sí que es verdad que si un determinado contrato o sus actores relacionados acumulan un número significativo de banderas rojas, se puede decir con una probabilidad alta de que ese contrato es fraudulento.
+
+¿Y qué son las banderas rojas? La Fundación Civio nos lo cuenta en el siguiente video: 
+
 [![¿Qué son las banderas rojas?](https://img.youtube.com/vi/-GXQVDfQL0E/0.jpg)](https://www.youtube.com/watch?v=-GXQVDfQL0E)
 ### Enfoque 2: Detección de tramas
+
+Banderas rojas pueden haber cualitativas o cuantitativas. Evidentemente, nosotros estaremos interesados en las cuantitativas ya que, son a partir de éstas a partir de las cuales se podrán extraer indicadores de riesgo en los contratos públicos.
+
 ## Visualización
 Sería interesante:
 - Listado de licitadores y cuántas veces han ganado (¿quizás, también, agregado por Órgano?)
